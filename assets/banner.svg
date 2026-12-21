@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F17" />
+      <stop offset="55%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#090D14" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 60) rotate(135) scale(460 300)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 260) rotate(25) scale(420 260)">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)" />
+  <rect width="1200" height="300" rx="18" fill="url(#grid)" />
+  <rect width="1200" height="300" rx="18" fill="url(#glow1)" />
+  <rect width="1200" height="300" rx="18" fill="url(#glow2)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="17.25" stroke="#334155" stroke-opacity="0.75" stroke-width="1.5" />
+
+  <!-- Top terminal badge -->
+  <rect x="64" y="48" width="346" height="30" rx="15" fill="#0F172A" stroke="#334155" stroke-width="1" />
+  <circle cx="84" cy="63" r="4.5" fill="#22C55E" />
+  <text x="98" y="67.5" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="0.06em">
+    SYSTEMS · FULL-STACK · CROSS-PLATFORM
+  </text>
+
+  <!-- Main Heading -->
+  <text x="64" y="136" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-0.02em">
+    Muhammed Asad N
+  </text>
+
+  <!-- Subtitle -->
+  <text x="64" y="180" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="400">
+    Shipping software across Desktop, Android, Web &amp; Cloud Systems
+  </text>
+
+  <!-- Stack pills -->
+  <g transform="translate(64, 214)">
+    <rect x="0" y="0" width="106" height="34" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1" />
+    <text x="53" y="21.5" text-anchor="middle" fill="#FDBA74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600">Rust · Tauri</text>
+
+    <rect x="118" y="0" width="132" height="34" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1" />
+    <text x="184" y="21.5" text-anchor="middle" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600">Next.js · TS</text>
+
+    <rect x="262" y="0" width="144" height="34" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1" />
+    <text x="334" y="21.5" text-anchor="middle" fill="#C4B5FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600">Kotlin · Compose</text>
+
+    <rect x="418" y="0" width="138" height="34" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1" />
+    <text x="487" y="21.5" text-anchor="middle" fill="#86EFAC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600">Python · FastAPI</text>
+
+    <rect x="568" y="0" width="106" height="34" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1" />
+    <text x="621" y="21.5" text-anchor="middle" fill="#FCA5A5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600">C99 · SDL2</text>
+
+    <rect x="686" y="0" width="142" height="34" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1" />
+    <text x="757" y="21.5" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600">Docker · BullMQ</text>
+  </g>
+
+  <!-- Right-side architectural node diagram accent -->
+  <g opacity="0.9">
+    <rect x="920" y="54" width="222" height="192" rx="14" fill="#0F172A" fill-opacity="0.88" stroke="#334155" stroke-width="1.2" />
+    <circle cx="940" cy="74" r="4" fill="#EF4444" />
+    <circle cx="954" cy="74" r="4" fill="#F59E0B" />
+    <circle cx="968" cy="74" r="4" fill="#22C55E" />
+    <line x1="920" y1="90" x2="1142" y2="90" stroke="#1E293B" stroke-width="1" />
+
+    <text x="938" y="116" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">$ whoami</text>
+    <text x="938" y="136" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">systems-engineer</text>
+    <text x="938" y="164" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">$ focus --2026</text>
+    <text x="938" y="184" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">- rust / tauri desktop</text>
+    <text x="938" y="202" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">- next.js &amp; cloud workers</text>
+    <text x="938" y="220" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">- kotlin android &amp; c99</text>
+  </g>
+</svg>

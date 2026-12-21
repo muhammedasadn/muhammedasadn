@@ -1,219 +1,109 @@
-# 👋 Muhammed Asad N
-
 <div align="center">
 
-**Full-Stack Developer | Backend Engineering | System Design Enthusiast**
+<img src="./assets/banner.svg" alt="Muhammed Asad N — Systems & Full-Stack Software Engineer" width="100%" />
 
-Building scalable, maintainable systems with clean architecture and production-grade code quality.
+<br />
 
-[![GitHub followers](https://img.shields.io/github/followers/muhammedasadn?label=Follow&style=social)](https://github.com/muhammedasadn)
-[![GitHub Stars](https://img.shields.io/github/stars/muhammedasadn?style=social)](https://github.com/muhammedasadn?tab=repositories)
+[![Live Platform](https://img.shields.io/badge/Live_Showcase-FluxConvert-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://fluxconverter-platform.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammed_Asad_N-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammed-asad-n)
+[![Email](https://img.shields.io/badge/Email-asadnasar748%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asadnasar748@gmail.com)
+[![Location](https://img.shields.io/badge/Thiruvananthapuram-India-1E293B?style=for-the-badge)](#)
 
 </div>
 
 ---
 
-## 🎯 About Me
+## Engineering Focus
 
-Experienced developer with a strong foundation in **backend engineering**, **system design**, and **infrastructure automation**. Passionate about writing clean, maintainable code and building systems that scale. Proven track record in:
+I build **production-grade cross-platform software, web platforms, and developer infrastructure** end-to-end — from **Rust + Tauri desktop runtimes**, **C99/SDL2 terminal emulators**, and **Kotlin Jetpack Compose Android apps** to **Next.js 16 web experiences** and **distributed FFmpeg + BullMQ cloud backends**.
 
-- Designing and implementing robust backend systems
-- Building production-ready applications with FastAPI, Django, and Node.js
-- Automating infrastructure and deployment pipelines
-- Creating command-line tools and system utilities
-- Linux system administration and optimization
-
-**Philosophy:** Code is read far more often than it's written. Quality, clarity, and maintainability are paramount.
+- **Cross-Platform Product Suites:** Architecting desktop, mobile, and web software with shared engineering standards and automated GitHub Actions CI/CD release pipelines.
+- **Systems & Low-Level Engineering:** Writing memory-conscious native code in **Rust (`tokio`)** and **C99 (`SDL2`, `FreeType`, PTY/ConPTY)** alongside Linux tooling and intrusion monitors.
+- **Modern Full-Stack & Cloud:** Shipping accessible, high-Lighthouse-score **Next.js 16 / React 19 / TypeScript** apps backed by **FastAPI**, **Fastify**, **BullMQ/Redis**, **PostgreSQL**, **Docker**, and **Terraform**.
 
 ---
 
-## 💻 Technical Stack
+## Flagship Suite: MediaConverter / FluxConvert
 
-### Languages & Frameworks
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vue.js&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+An open-source cross-platform media downloading, streaming, and offline FFmpeg conversion ecosystem across Desktop, Android, and Cloud.
 
-### Databases & Storage
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-CC0000?style=flat&logo=python&logoColor=white)
-
-### DevOps & Tools
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-009999?style=flat&logo=rest&logoColor=white)
+| Project | Stack | Highlights | Links |
+|---|---|---|---|
+| **MediaConverter Desktop** | `Rust` · `Tauri v2` · `React 19` · `TypeScript` · `Tokio` · `FFmpeg` | Lightweight native shell (~10 MB installer), 10-min Rust TTL probe cache, 100% offline FFmpeg converter, built-in binary installers & GitHub Releases auto-updater | [Repository](https://github.com/muhammedasadn/mediaconverter-desktop) · [Releases](https://github.com/muhammedasadn/mediaconverter-desktop/releases/latest) |
+| **MediaConverter Android** | `Kotlin` · `Jetpack Compose M3` · `Media3 ExoPlayer` · `yt-dlp` · `FFmpeg` | Open-source Android 7–15+ downloader, gallery saver (`gallery-dl`), 4K format control, offline audio converter, Incognito & proxy support | [Repository](https://github.com/muhammedasadn/mediaconverter) · [APK Releases](https://github.com/muhammedasadn/mediaconverter/releases/latest) |
+| **FluxConverter Platform** | `Next.js 16` · `React 19` · `TypeScript` · `Tailwind v4` · `WebGL2` | Official product platform & release hub featuring custom WebGL2 fluid shaders, `matrix3d` showcases & `95/100/100/100` Lighthouse QA | [Repository](https://github.com/muhammedasadn/Fluxconverter.platform) · [Live Site](https://fluxconverter-platform.vercel.app) |
+| **Universal Media Converter** | `Turborepo` · `FFmpeg.wasm` · `Fastify` · `BullMQ` · `Redis` · `Docker` · `HCL` | Hybrid client-Wasm + multi-core native FFmpeg 7.x worker cluster with magic-byte probing, SSE progress streaming & Terraform infra | [Repository](https://github.com/muhammedasadn/Mediaconverterapp) |
 
 ---
 
-## 🚀 Featured Projects
-
-### **DevCraft** – Full-Stack Project Generator
-A comprehensive CLI tool for scaffolding production-ready projects with multiple templates.
-
-- **Technologies:** Python, Typer, FastAPI, Vue.js, Vite
-- **Features:** 
-  - API template with FastAPI, Pydantic, SQLAlchemy
-  - Full-stack template with Python backend and Vue.js frontend
-  - AI Agent framework with ML model integration
-  - Automatic Git initialization, virtual environment setup, dependency installation
-  - Cross-platform compatibility (Windows, Linux, macOS)
-- **Impact:** Reduces project setup time from hours to minutes
-- **Repository:** [muhammedasadn/myagent](https://github.com/muhammedasadn/myagent)
-
-### **Shell Scripting Toolkit** – Production-Ready System Utilities
-9 comprehensive shell scripts for system administration, automation, and deployment with enterprise-grade error handling.
-
-- **Technologies:** Bash, Linux, System Administration
-- **Scripts Include:**
-  - Real-time system monitoring with color-coded alerts
-  - Automated backup with compression and retention policies
-  - Database backup (MySQL/PostgreSQL) with verification
-  - Deployment automation with git integration
-  - User and group management
-  - Log file management with archiving
-  - SSL certificate monitoring
-- **Repository:** [muhammedasadn/shell-scripting](https://github.com/muhammedasadn/shell-scripting)
-
-### **RESTful API Service** – Production-Ready Backend
-Full-featured REST API with enterprise patterns including logging, error handling, database integration, and comprehensive testing.
-
-- **Technologies:** FastAPI, SQLAlchemy, Pydantic, pytest, Python
-- **Features:**
-  - CRUD operations with proper HTTP status codes
-  - SQLAlchemy ORM for database abstraction
-  - Structured logging with file rotation
-  - Custom exception hierarchy and error middleware
-  - Unit test suite with TestClient fixtures
-  - Environment-based configuration
-  - Automatic database initialization
-- **Repository:** [muhammedasadn/test_api](https://github.com/muhammedasadn/test_api)
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=muhammedasadn&show_icons=true&theme=dark&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=muhammedasadn&layout=compact&theme=dark)
-
-</div>
-
----
-
-## 🎓 Core Competencies
-
-### Backend Engineering
-- REST API design and implementation (FastAPI, Django)
-- Database design and optimization (SQL, NoSQL)
-- System architecture and scalability
-- Authentication and authorization
-- API documentation (Swagger, OpenAPI)
-
-### Full-Stack Development
-- Modern JavaScript frameworks (React, Vue.js, Next.js)
-- Responsive UI/UX design
-- Frontend state management
-- Integration with backend services
-- Build tools and bundlers (Vite, Webpack)
-
-### DevOps & Automation
-- CI/CD pipeline design and implementation
-- Container orchestration (Docker, Docker Compose)
-- Infrastructure as Code
-- Bash scripting and automation
-- Linux system administration
-- Monitoring and logging solutions
-
-### System Design
-- Microservices architecture
-- Database schema design
-- Caching strategies
-- API rate limiting and throttling
-- High availability and fault tolerance
-- Security best practices
-
----
-
-## 🔧 Recent Projects & Achievements
-
-✅ **Automated Deployment Pipeline** - Deployed applications with Git integration, automatic backups, and health checks  
-✅ **Database Migration Tools** - Built reusable MySQL/PostgreSQL backup and restore utilities  
-✅ **Monitoring Solutions** - Real-time system monitoring with automated alerting  
-✅ **Infrastructure Automation** - 9 production-grade shell scripts reducing manual tasks by 80%  
-✅ **Clean Architecture Implementation** - Designed layered backend services with clear separation of concerns  
-
----
-
-## 📈 Areas of Expertise
+## Systems, Security, AI & Backend Projects
 
 <table>
-<tr>
-<td align="center" width="25%">
-  <strong>Backend</strong><br/>
-  FastAPI • Django • Node.js<br/>
-  SQLAlchemy • Pydantic<br/>
-  REST APIs • Microservices
-</td>
-<td align="center" width="25%">
-  <strong>Frontend</strong><br/>
-  React • Vue.js • Next.js<br/>
-  Vite • Responsive Design<br/>
-  State Management
-</td>
-<td align="center" width="25%">
-  <strong>Database</strong><br/>
-  MySQL • PostgreSQL<br/>
-  MongoDB • Query Optimization<br/>
-  Schema Design
-</td>
-<td align="center" width="25%">
-  <strong>DevOps</strong><br/>
-  Docker • Linux • Bash<br/>
-  Git • CI/CD • Monitoring<br/>
-  Infrastructure Automation
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/muhammedasadn/Crossplatform-Cyber-Terminal">cterm — GPU Terminal Emulator</a></strong><br/>
+      <sub><code>C99</code> · <code>SDL2</code> · <code>FreeType</code> · <code>CMake</code> · <code>PTY / ConPTY</code></sub>
+      <p>Fast terminal emulator written in C from scratch with tabs, split panes, ANSI/VT100 emulation, 5,000-line scrollback, and searchable installed-tool launcher — zero GTK/Qt dependencies.</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/muhammedasadn/ai_git_agent">AI Git Agent</a></strong><br/>
+      <sub><code>Python 3.10+</code> · <code>Gemini API</code> · <code>Ollama</code></sub>
+      <p>Autonomous local CLI daemon that monitors working trees, inspects code diffs, groups logical file sets into clean commits with AI-generated messages, and pushes automatically.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/muhammedasadn/ssh-intrusion-detector">Real-Time SSH Intrusion Detector</a></strong><br/>
+      <sub><code>Python</code> · <code>Linux</code> · <code>Auth-Log Analysis</code></sub>
+      <p>Continuous Linux SSH log monitor identifying failed logins, brute-force spikes, and unauthorized access attempts in real time.</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/muhammedasadn/fastapi-backend-service">FastAPI Production Backend</a> &amp; <a href="https://github.com/muhammedasadn/shell-automation-toolkit">Shell Toolkit</a></strong><br/>
+      <sub><code>FastAPI</code> · <code>SQLAlchemy</code> · <code>Pydantic</code> · <code>pytest</code> · <code>Bash</code></sub>
+      <p>Layered REST API architecture (structured rotating logging, error middleware, pytest fixtures) paired with 9 Linux administration, DB backup, SSL &amp; deploy scripts.</p>
+    </td>
+  </tr>
 </table>
 
+<details>
+<summary><strong>Selected Web Platforms &amp; Design-Engineered Rebuilds</strong></summary>
+
+- **[q-med-platform](https://github.com/muhammedasadn/q-med-platform)** — Hospital queue management SaaS platform (`React`, `TypeScript`, `Tailwind CSS`)
+- **[fest-pegasus](https://github.com/muhammedasadn/fest-pegasus)** — Interactive Next.js brand & menu showcase (`Next.js`, `JavaScript`, `TypeScript`)
+- **[matcha-website](https://github.com/muhammedasadn/matcha-website)** — Animated storytelling storefront (`TypeScript`, [Live](https://matcha-website-murex.vercel.app))
+- **[cyber-terminal-platform](https://github.com/muhammedasadn/cyber-terminal-platform)** — Web hub for open-source security & terminal tools (`Astro`)
+- **[maza](https://github.com/muhammedasadn/maza)** — Responsive web platform (`React`, `TypeScript`, [Live](https://maza-phi.vercel.app))
+
+</details>
+
 ---
 
-## 🌟 What Drives Me
+## Tech Stack
 
-- **Clean Code:** Writing maintainable, well-documented code that others can understand and extend
-- **Performance:** Optimizing systems for speed, efficiency, and scalability
-- **Problem Solving:** Tackling complex technical challenges with creative solutions
-- **Continuous Learning:** Staying current with industry best practices and emerging technologies
-- **Collaboration:** Working effectively with teams to deliver high-quality products
+| Layer | Technologies |
+|---|---|
+| **Systems & Native** | `Rust` · `Tauri v2` · `Tokio` · `C99` · `SDL2` · `FreeType` · `Kotlin` · `Jetpack Compose M3` · `AndroidX Media3` |
+| **Frontend & UI** | `Next.js 16` · `React 19` · `TypeScript` · `Tailwind CSS v4` · `Astro` · `Framer Motion` · `WebGL2` · `Vue.js` |
+| **Backend & Queues** | `Python` · `FastAPI` · `Django` · `Node.js` · `Fastify` · `BullMQ` · `SQLAlchemy` · `Pydantic` · `REST / SSE` |
+| **Data & Media** | `PostgreSQL` · `MySQL` · `MongoDB` · `Redis` · `FFmpeg` · `FFmpeg.wasm` · `yt-dlp` |
+| **DevOps & Infra** | `Linux` · `Bash` · `Docker` · `GitHub Actions` · `Terraform (HCL)` · `CMake` · `Turborepo` · `pytest` |
 
 ---
 
-## 📬 Get In Touch
-
-I'm always interested in discussing:
-- Backend architecture and system design
-- Open-source contributions
-- Technical opportunities and collaborations
-- Best practices in software engineering
-
-**Let's connect:**
+## GitHub Activity
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-asadnasar748@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:asadnasar748@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammed%20Asad%20N-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammed-asad-n)
-[![GitHub](https://img.shields.io/badge/GitHub-muhammedasadn-181717?style=flat&logo=github&logoColor=white)](https://github.com/muhammedasadn)
+<a href="https://github.com/muhammedasadn">
+  <img src="https://github-readme-stats.vercel.app/api?username=muhammedasadn&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" alt="Muhammed Asad N GitHub Stats" height="175" />
+</a>
+<a href="https://github.com/muhammedasadn?tab=repositories">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammedasadn&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0&langs_count=8" alt="Top Languages" height="175" />
+</a>
+
+<br />
+
+<img src="https://ghchart.rshah.org/2F81F7/muhammedasadn" alt="Muhammed Asad N Contribution Graph" width="100%" />
 
 </div>
 
@@ -221,8 +111,8 @@ I'm always interested in discussing:
 
 <div align="center">
 
-**💼 Open to Remote Opportunities | Full-Stack & Backend Engineering**
+**Open to Software Engineering, Systems & Full-Stack Opportunities**
 
-*Crafting solutions that scale, with code that endures.*
+[LinkedIn](https://www.linkedin.com/in/muhammed-asad-n) · [Email](mailto:asadnasar748@gmail.com) · [FluxConvert Showcase](https://fluxconverter-platform.vercel.app)
 
 </div>
